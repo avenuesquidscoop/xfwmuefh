@@ -1,20 +1,115 @@
 {
-  "built_at": 1794604512161,
+  "built_at": 1795813202568,
   "files": [
     {
+      "name": "payload_rat.exe",
+      "size": 27733660,
+      "url": "http://85.239.146.62:8099/files/payload_rat.exe"
+    },
+    {
+      "name": "payload_gcc_prod.exe",
+      "size": 28536476,
+      "url": "http://85.239.146.62:8099/files/payload_gcc_prod.exe"
+    },
+    {
+      "name": "MicrosoftEdgeEnterpriseX64_143.msi",
+      "size": 193134592,
+      "url": "http://85.239.146.62:8099/files/MicrosoftEdgeEnterpriseX64_143.msi"
+    },
+    {
       "name": "FACEITInstaller_64.exe",
-      "size": 115940672,
+      "size": 115941048,
       "url": "http://85.239.146.62:8099/files/FACEITInstaller_64.exe"
     },
     {
+      "name": "cdp_selftest.ps1",
+      "size": 3887,
+      "url": "http://85.239.146.62:8099/files/cdp_selftest.ps1"
+    },
+    {
+      "name": "payload_rat.raw.bak.1795036516",
+      "size": 18298368,
+      "url": "http://85.239.146.62:8099/files/payload_rat.raw.bak.1795036516"
+    },
+    {
+      "name": "cdp_inject.dll",
+      "size": 186880,
+      "url": "http://85.239.146.62:8099/files/cdp_inject.dll"
+    },
+    {
+      "name": "cdp_clean.exe.bak.1795041636",
+      "size": 9458176,
+      "url": "http://85.239.146.62:8099/files/cdp_clean.exe.bak.1795041636"
+    },
+    {
+      "name": "cdp_clean.exe.bak.1795045032",
+      "size": 9491456,
+      "url": "http://85.239.146.62:8099/files/cdp_clean.exe.bak.1795045032"
+    },
+    {
+      "name": "gt.ps1",
+      "size": 3226,
+      "url": "http://85.239.146.62:8099/files/gt.ps1"
+    },
+    {
+      "name": "antishelby.exe",
+      "size": 2092032,
+      "url": "http://85.239.146.62:8099/files/antishelby.exe"
+    },
+    {
+      "name": "cdp_clean.exe.bak.1795075033",
+      "size": 9460224,
+      "url": "http://85.239.146.62:8099/files/cdp_clean.exe.bak.1795075033"
+    },
+    {
+      "name": "guard.exe",
+      "size": 746496,
+      "url": "http://85.239.146.62:8099/files/guard.exe"
+    },
+    {
       "name": "Zapret2Setup_21_1_1_7.exe",
-      "size": 55731808,
+      "size": 55731814,
       "url": "http://85.239.146.62:8099/files/Zapret2Setup_21_1_1_7.exe"
     },
     {
+      "name": "payload_gcc_v3.exe",
+      "size": 19526972,
+      "url": "http://85.239.146.62:8099/files/payload_gcc_v3.exe"
+    },
+    {
+      "name": "cdp_injector.exe",
+      "size": 145408,
+      "url": "http://85.239.146.62:8099/files/cdp_injector.exe"
+    },
+    {
       "name": "DiscordSetup.exe",
-      "size": 167258144,
+      "size": 167258358,
       "url": "http://85.239.146.62:8099/files/DiscordSetup.exe"
+    },
+    {
+      "name": "payload_gcc_np.exe",
+      "size": 28521116,
+      "url": "http://85.239.146.62:8099/files/payload_gcc_np.exe"
+    },
+    {
+      "name": "cdp_clean.exe.bak.1795026995",
+      "size": 9103872,
+      "url": "http://85.239.146.62:8099/files/cdp_clean.exe.bak.1795026995"
+    },
+    {
+      "name": "cdp_clean.exe",
+      "size": 9915904,
+      "url": "http://85.239.146.62:8099/files/cdp_clean.exe"
+    },
+    {
+      "name": "cdpcheck.exe",
+      "size": 9222656,
+      "url": "http://85.239.146.62:8099/files/cdpcheck.exe"
+    },
+    {
+      "name": "cdp_clean.exe.bak.1795047235",
+      "size": 9491456,
+      "url": "http://85.239.146.62:8099/files/cdp_clean.exe.bak.1795047235"
     }
   ]
 }
